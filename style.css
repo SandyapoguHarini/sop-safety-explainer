@@ -1,0 +1,110 @@
+/* =======================
+   GLOBAL BACKGROUND
+======================= */
+.stApp {
+    background: linear-gradient(
+        rgba(246, 248, 243, 0.92),
+        rgba(246, 248, 243, 0.92)
+    ),
+    url("background.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #2F3A33;
+    font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+/* =======================
+   MAIN TITLE
+======================= */
+.main-title {
+    font-size: 2.3rem;
+    font-weight: 700;
+    color: #444F45;
+    margin-bottom: 0.3rem;
+}
+
+/* =======================
+   SUBTITLE
+======================= */
+.subtitle {
+    font-size: 0.95rem;
+    color: #6B776E;
+    margin-bottom: 1.8rem;
+}
+
+/* =======================
+   CARD CONTAINER
+======================= */
+.card {
+    background-color: #E9F0E4;
+    padding: 1.6rem;
+    border-radius: 14px;
+    border: 1px solid #D3DEC9;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+    margin-bottom: 1.6rem;
+}
+
+/* =======================
+   INPUT
+======================= */
+.stTextInput input {
+    background-color: #FFFFFF;
+    border: 1px solid #C8D4C0;
+    color: #2F3A33;
+    border-radius: 10px;
+    padding: 0.6rem;
+}
+
+/* =======================
+   BUTTON
+======================= */
+.stButton > button {
+    background-color: #93B874;
+    color: #1F2A22;
+    font-weight: 600;
+    border-radius: 10px;
+    padding: 0.65rem 1.4rem;
+    border: none;
+}
+
+.stButton > button:hover {
+    background-color: #7FAE5F;
+}
+
+/* =======================
+   CALLOUT BOXES
+======================= */
+.info-box {
+    background-color: #E3F2FD;
+    border-left: 6px solid #3B82F6;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.warning-box {
+    background-color: #FEF3C7;
+    border-left: 6px solid #F59E0B;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.tip-box {
+    background-color: #ECFDF5;
+    border-left: 6px solid #10B981;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+/* =======================
+   FOOTER
+======================= */
+.footer {
+    font-size: 0.78rem;
+    color: #6B776E;
+    text-align: center;
+    margin-top: 2.2rem;
+}
